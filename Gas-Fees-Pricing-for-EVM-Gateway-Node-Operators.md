@@ -1,6 +1,6 @@
 ## Configuration
 
-Currently, EVM Gateway Node Operators can use the `--gas-price` CLI flag, to set the minimum acceptable gas price for EVM transactions coming through the `eth_sendRawTransaction` endpoint.
+As of v1.0.5 release, EVM Gateway Node Operators can use the `--gas-price` CLI flag, to set the minimum acceptable gas price for EVM transactions coming through the `eth_sendRawTransaction` endpoint.
 
 The configured gas price for each EVM Gateway node, can be retrieved through the relevant JSON-RPC endpoint:
 ```bash
